@@ -1,0 +1,48 @@
+{
+ "champion": "v2",
+ "history": [
+  {
+   "version": "v1",
+   "event": "trained",
+   "at": "2026-12-05T18:37:00+00:00",
+   "cutoff": "2026-10-01",
+   "holdout_mdape_pct": 6.521
+  },
+  {
+   "version": "v1",
+   "event": "promoted",
+   "at": "2026-12-05T18:37:07+00:00",
+   "promoted": true,
+   "reason": "first model",
+   "challenger_mdape_pct": 6.521
+  },
+  {
+   "version": "v2",
+   "event": "trained",
+   "at": "2026-12-05T18:37:54+00:00",
+   "cutoff": "2026-11-03",
+   "holdout_mdape_pct": 6.749
+  },
+  {
+   "version": "v2",
+   "event": "promoted",
+   "at": "2026-12-05T18:37:59+00:00",
+   "champion": "v1",
+   "challenger_mdape_pct": 6.749,
+   "champion_mdape_pct": 6.492,
+   "n_sales": 7814,
+   "promoted": true,
+   "reason": "difference within noise: fresher model goes live",
+   "diff_pct_points": 0.258,
+   "ci95": [
+    0.171,
+    0.387
+   ]
+  }
+ ],
+ "serving_snapshot": {
+  "as_of": "2026-11-03",
+  "path": "/app/artifacts/serving/2026-11-03",
+  "at": "2026-12-05T18:38:01+00:00"
+ }
+}

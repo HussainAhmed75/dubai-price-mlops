@@ -1,0 +1,16 @@
+{
+ "to_oct04_seed42": 6.749,
+ "to_oct04_seed1": 6.604,
+ "to_oct04_seed2": 6.465,
+ "to_oct04_seed3": 6.588,
+ "to_oct01_seed42": 6.492,
+ "to_oct01_seed1": 6.714,
+ "to_oct01_seed2": 6.569,
+ "to_oct01_seed3": 6.572,
+ "window_2024_06_seed42": 6.162,
+ "window_2024_06_seed1": 6.259,
+ "window_2024_06_seed2": 6.154,
+ "window_2024_06_seed3": 6.287,
+ "window_2024_06_seed_sd": 0.0675,
+ "gate_margin_pct_points": 0.19
+}

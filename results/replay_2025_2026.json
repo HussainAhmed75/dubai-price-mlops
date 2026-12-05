@@ -1,0 +1,756 @@
+{
+ "first_month": "2025-01",
+ "last_month": "2026-10",
+ "start_cutoff": "2025-01-01",
+ "triggered_champion": "2026-06-01",
+ "months": [
+  {
+   "month": "2025-01",
+   "n_sales": 10567,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-01-01",
+    "monthly": "2025-01-01"
+   },
+   "frozen_no_refresh": 7.022367089580436,
+   "frozen": 6.215121384467407,
+   "triggered": 6.215121384467407,
+   "monthly_no_refresh": 7.022367089580436,
+   "monthly": 6.215121384467407,
+   "building_rule": 9.365,
+   "psi": {
+    "log_area_sqm": 0.012,
+    "rooms": 0.0023,
+    "proj_age_days": 0.0345,
+    "area_vs_market": 0.1979,
+    "segment_vs_market": 0.0284
+   },
+   "psi_alerts": [],
+   "interval_coverage_pct": 82.36,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-02",
+   "n_sales": 12486,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-02-01",
+    "monthly": "2025-02-01"
+   },
+   "frozen_no_refresh": 7.395595101436695,
+   "frozen": 6.368433820312444,
+   "triggered": 6.368433820312444,
+   "monthly_no_refresh": 6.468703721546337,
+   "monthly": 6.222295355320208,
+   "building_rule": 9.736,
+   "psi": {
+    "log_area_sqm": 0.0234,
+    "rooms": 0.0076,
+    "proj_age_days": 0.0456,
+    "area_vs_market": 0.2477,
+    "segment_vs_market": 0.0495
+   },
+   "psi_alerts": [],
+   "interval_coverage_pct": 81.51,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-03",
+   "n_sales": 12185,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-03-01",
+    "monthly": "2025-03-01"
+   },
+   "frozen_no_refresh": 7.9688577586930815,
+   "frozen": 6.472398528725355,
+   "triggered": 6.472398528725355,
+   "monthly_no_refresh": 6.485270921192717,
+   "monthly": 6.178988766999484,
+   "building_rule": 9.34,
+   "psi": {
+    "log_area_sqm": 0.0161,
+    "rooms": 0.003,
+    "proj_age_days": 0.0187,
+    "area_vs_market": 0.1593,
+    "segment_vs_market": 0.0804
+   },
+   "psi_alerts": [],
+   "interval_coverage_pct": 82.09,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-04",
+   "n_sales": 13746,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-04-01",
+    "monthly": "2025-04-01"
+   },
+   "frozen_no_refresh": 8.387509790251924,
+   "frozen": 6.524825575932877,
+   "triggered": 6.524825575932877,
+   "monthly_no_refresh": 6.6194967662873,
+   "monthly": 6.118505437903998,
+   "building_rule": 9.099,
+   "psi": {
+    "log_area_sqm": 0.0231,
+    "rooms": 0.0105,
+    "proj_age_days": 0.1011,
+    "area_vs_market": 0.2001,
+    "segment_vs_market": 0.0663
+   },
+   "psi_alerts": [],
+   "interval_coverage_pct": 79.81,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-05",
+   "n_sales": 14154,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-05-01",
+    "monthly": "2025-05-01"
+   },
+   "frozen_no_refresh": 8.727953191297473,
+   "frozen": 6.499578871457107,
+   "triggered": 6.499578871457107,
+   "monthly_no_refresh": 6.311067543614318,
+   "monthly": 6.176413058912268,
+   "building_rule": 9.105,
+   "psi": {
+    "log_area_sqm": 0.0185,
+    "rooms": 0.0131,
+    "proj_age_days": 0.0919,
+    "area_vs_market": 0.1676,
+    "segment_vs_market": 0.0622
+   },
+   "psi_alerts": [],
+   "interval_coverage_pct": 80.61,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-06",
+   "n_sales": 12951,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-06-01",
+    "monthly": "2025-06-01"
+   },
+   "frozen_no_refresh": 9.327739417376991,
+   "frozen": 6.223489512627345,
+   "triggered": 6.223489512627345,
+   "monthly_no_refresh": 6.256925391359699,
+   "monthly": 5.725515094564569,
+   "building_rule": 8.324,
+   "psi": {
+    "log_area_sqm": 0.0225,
+    "rooms": 0.0261,
+    "proj_age_days": 0.0893,
+    "area_vs_market": 0.1866,
+    "segment_vs_market": 0.076
+   },
+   "psi_alerts": [],
+   "interval_coverage_pct": 81.7,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-07",
+   "n_sales": 16286,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-07-01",
+    "monthly": "2025-07-01"
+   },
+   "frozen_no_refresh": 10.360465037389618,
+   "frozen": 6.3220545206445875,
+   "triggered": 6.3220545206445875,
+   "monthly_no_refresh": 6.030955112049206,
+   "monthly": 5.751317031203139,
+   "building_rule": 7.82,
+   "psi": {
+    "log_area_sqm": 0.0461,
+    "rooms": 0.0485,
+    "proj_age_days": 0.1066,
+    "area_vs_market": 0.4968,
+    "segment_vs_market": 0.1599
+   },
+   "psi_alerts": [
+    "area_vs_market"
+   ],
+   "interval_coverage_pct": 81.51,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-08",
+   "n_sales": 15510,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-08-01",
+    "monthly": "2025-08-01"
+   },
+   "frozen_no_refresh": 11.455475580811454,
+   "frozen": 6.39228432781735,
+   "triggered": 6.39228432781735,
+   "monthly_no_refresh": 6.655714334855556,
+   "monthly": 5.967289384971648,
+   "building_rule": 8.168,
+   "psi": {
+    "log_area_sqm": 0.0635,
+    "rooms": 0.0614,
+    "proj_age_days": 0.109,
+    "area_vs_market": 0.4426,
+    "segment_vs_market": 0.166
+   },
+   "psi_alerts": [
+    "area_vs_market"
+   ],
+   "interval_coverage_pct": 81.06,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-09",
+   "n_sales": 17295,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-09-01",
+    "monthly": "2025-09-01"
+   },
+   "frozen_no_refresh": 11.808544955561812,
+   "frozen": 6.199344199604571,
+   "triggered": 6.199344199604571,
+   "monthly_no_refresh": 5.93139402825772,
+   "monthly": 5.53346104456106,
+   "building_rule": 8.534,
+   "psi": {
+    "log_area_sqm": 0.0683,
+    "rooms": 0.0743,
+    "proj_age_days": 0.1408,
+    "area_vs_market": 0.9569,
+    "segment_vs_market": 0.2105
+   },
+   "psi_alerts": [
+    "area_vs_market"
+   ],
+   "interval_coverage_pct": 81.14,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-10",
+   "n_sales": 16502,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-10-01",
+    "monthly": "2025-10-01"
+   },
+   "frozen_no_refresh": 12.053605921177029,
+   "frozen": 6.36910271327516,
+   "triggered": 6.36910271327516,
+   "monthly_no_refresh": 5.9761721217601576,
+   "monthly": 5.6300301388072,
+   "building_rule": 9.139,
+   "psi": {
+    "log_area_sqm": 0.0399,
+    "rooms": 0.0366,
+    "proj_age_days": 0.0804,
+    "area_vs_market": 0.5916,
+    "segment_vs_market": 0.2428
+   },
+   "psi_alerts": [
+    "area_vs_market"
+   ],
+   "interval_coverage_pct": 80.88,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-11",
+   "n_sales": 16053,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-11-01",
+    "monthly": "2025-11-01"
+   },
+   "frozen_no_refresh": 12.358858535777008,
+   "frozen": 6.263003738035719,
+   "triggered": 6.263003738035719,
+   "monthly_no_refresh": 6.042860030219447,
+   "monthly": 5.567200496399335,
+   "building_rule": 7.946,
+   "psi": {
+    "log_area_sqm": 0.0356,
+    "rooms": 0.0277,
+    "proj_age_days": 0.0818,
+    "area_vs_market": 0.6008,
+    "segment_vs_market": 0.2753
+   },
+   "psi_alerts": [
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 81.4,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2025-12",
+   "n_sales": 16179,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2025-12-01",
+    "monthly": "2025-12-01"
+   },
+   "frozen_no_refresh": 13.878085266410642,
+   "frozen": 6.969812052533052,
+   "triggered": 6.969812052533052,
+   "monthly_no_refresh": 6.938237377408349,
+   "monthly": 6.215677514814773,
+   "building_rule": 9.67,
+   "psi": {
+    "log_area_sqm": 0.0388,
+    "rooms": 0.0188,
+    "proj_age_days": 0.0864,
+    "area_vs_market": 0.5623,
+    "segment_vs_market": 0.3915
+   },
+   "psi_alerts": [
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 79.68,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-01",
+   "n_sales": 13526,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2026-01-01",
+    "monthly": "2026-01-01"
+   },
+   "frozen_no_refresh": 13.927028545674519,
+   "frozen": 6.423935652574472,
+   "triggered": 6.423935652574472,
+   "monthly_no_refresh": 5.889141392178645,
+   "monthly": 5.781192933660977,
+   "building_rule": 8.754,
+   "psi": {
+    "log_area_sqm": 0.0195,
+    "rooms": 0.0201,
+    "proj_age_days": 0.0486,
+    "area_vs_market": 0.5975,
+    "segment_vs_market": 0.2601
+   },
+   "psi_alerts": [
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 79.71,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-02",
+   "n_sales": 13284,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2026-02-01",
+    "monthly": "2026-02-01"
+   },
+   "frozen_no_refresh": 13.782217474365217,
+   "frozen": 6.961609533503987,
+   "triggered": 6.961609533503987,
+   "monthly_no_refresh": 6.835588528816711,
+   "monthly": 6.709643328781239,
+   "building_rule": 8.066,
+   "psi": {
+    "log_area_sqm": 0.0725,
+    "rooms": 0.044,
+    "proj_age_days": 0.065,
+    "area_vs_market": 0.6178,
+    "segment_vs_market": 0.2138
+   },
+   "psi_alerts": [
+    "area_vs_market"
+   ],
+   "interval_coverage_pct": 78.79,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-03",
+   "n_sales": 10001,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2026-03-01",
+    "monthly": "2026-03-01"
+   },
+   "frozen_no_refresh": 13.697518941610227,
+   "frozen": 6.990735073591195,
+   "triggered": 6.990735073591195,
+   "monthly_no_refresh": 6.37241570838888,
+   "monthly": 6.003840132145926,
+   "building_rule": 7.158,
+   "psi": {
+    "log_area_sqm": 0.1194,
+    "rooms": 0.2291,
+    "proj_age_days": 0.1138,
+    "area_vs_market": 0.5053,
+    "segment_vs_market": 0.4455
+   },
+   "psi_alerts": [
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 77.05,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-04",
+   "n_sales": 10730,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2026-04-01",
+    "monthly": "2026-04-01"
+   },
+   "frozen_no_refresh": 13.359377317916794,
+   "frozen": 7.072981163829742,
+   "triggered": 7.072981163829742,
+   "monthly_no_refresh": 5.883027137890337,
+   "monthly": 5.7574540586815255,
+   "building_rule": 6.747,
+   "psi": {
+    "log_area_sqm": 0.1076,
+    "rooms": 0.2342,
+    "proj_age_days": 0.1357,
+    "area_vs_market": 0.3414,
+    "segment_vs_market": 0.3866
+   },
+   "psi_alerts": [
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 76.62,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-05",
+   "n_sales": 7687,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2025-01-01",
+    "monthly_no_refresh": "2026-05-01",
+    "monthly": "2026-05-01"
+   },
+   "frozen_no_refresh": 11.806714450340076,
+   "frozen": 8.202083304575053,
+   "triggered": 8.202083304575053,
+   "monthly_no_refresh": 6.582972530757764,
+   "monthly": 6.619881810495105,
+   "building_rule": 7.684,
+   "psi": {
+    "log_area_sqm": 0.2591,
+    "rooms": 0.2807,
+    "proj_age_days": 0.3201,
+    "area_vs_market": 0.7416,
+    "segment_vs_market": 0.432
+   },
+   "psi_alerts": [
+    "log_area_sqm",
+    "rooms",
+    "proj_age_days",
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 70.65,
+   "monitor_says_retrain": true
+  },
+  {
+   "month": "2026-06",
+   "n_sales": 10398,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2026-06-01",
+    "monthly_no_refresh": "2026-06-01",
+    "monthly": "2026-06-01"
+   },
+   "frozen_no_refresh": 11.290081443937488,
+   "frozen": 8.04368634438282,
+   "triggered": 6.25387826074062,
+   "monthly_no_refresh": 6.265678219417768,
+   "monthly": 6.25387826074062,
+   "building_rule": 7.467,
+   "psi": {
+    "log_area_sqm": 0.2812,
+    "rooms": 0.1232,
+    "proj_age_days": 0.4078,
+    "area_vs_market": 0.8477,
+    "segment_vs_market": 0.6947
+   },
+   "psi_alerts": [
+    "log_area_sqm",
+    "proj_age_days",
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 84.14,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-07",
+   "n_sales": 10910,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2026-06-01",
+    "monthly_no_refresh": "2026-07-01",
+    "monthly": "2026-07-01"
+   },
+   "frozen_no_refresh": 10.396887508007211,
+   "frozen": 8.377798275004833,
+   "triggered": 6.532820318850508,
+   "monthly_no_refresh": 6.5808952342464755,
+   "monthly": 6.154505699334011,
+   "building_rule": 7.674,
+   "psi": {
+    "log_area_sqm": 0.2858,
+    "rooms": 0.136,
+    "proj_age_days": 0.3064,
+    "area_vs_market": 0.826,
+    "segment_vs_market": 0.9154
+   },
+   "psi_alerts": [
+    "log_area_sqm",
+    "proj_age_days",
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 82.6,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-08",
+   "n_sales": 9246,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2026-06-01",
+    "monthly_no_refresh": "2026-08-01",
+    "monthly": "2026-08-01"
+   },
+   "frozen_no_refresh": 11.243782323569267,
+   "frozen": 7.985358726536246,
+   "triggered": 6.576820819575441,
+   "monthly_no_refresh": 6.673737727761436,
+   "monthly": 6.562726378291195,
+   "building_rule": 7.699,
+   "psi": {
+    "log_area_sqm": 0.2466,
+    "rooms": 0.104,
+    "proj_age_days": 0.289,
+    "area_vs_market": 1.3441,
+    "segment_vs_market": 1.1148
+   },
+   "psi_alerts": [
+    "proj_age_days",
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 82.49,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-09",
+   "n_sales": 8416,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2026-06-01",
+    "monthly_no_refresh": "2026-09-01",
+    "monthly": "2026-09-01"
+   },
+   "frozen_no_refresh": 11.094276461587413,
+   "frozen": 8.486673241106827,
+   "triggered": 6.9797932205912545,
+   "monthly_no_refresh": 6.552768657273661,
+   "monthly": 6.520689243074994,
+   "building_rule": 7.435,
+   "psi": {
+    "log_area_sqm": 0.089,
+    "rooms": 0.0783,
+    "proj_age_days": 0.3126,
+    "area_vs_market": 0.804,
+    "segment_vs_market": 0.7975
+   },
+   "psi_alerts": [
+    "proj_age_days",
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 81.42,
+   "monitor_says_retrain": false
+  },
+  {
+   "month": "2026-10",
+   "n_sales": 8419,
+   "model_cutoff": {
+    "frozen_no_refresh": "2025-01-01",
+    "frozen": "2025-01-01",
+    "triggered": "2026-06-01",
+    "monthly_no_refresh": "2026-10-01",
+    "monthly": "2026-10-01"
+   },
+   "frozen_no_refresh": 12.018556801608336,
+   "frozen": 8.905277821942656,
+   "triggered": 7.125421535660911,
+   "monthly_no_refresh": 6.680714514649136,
+   "monthly": 6.480715555542932,
+   "building_rule": 7.735,
+   "psi": {
+    "log_area_sqm": 0.0998,
+    "rooms": 0.0917,
+    "proj_age_days": 0.349,
+    "area_vs_market": 0.8572,
+    "segment_vs_market": 0.4946
+   },
+   "psi_alerts": [
+    "proj_age_days",
+    "area_vs_market",
+    "segment_vs_market"
+   ],
+   "interval_coverage_pct": 79.84,
+   "monitor_says_retrain": false
+  }
+ ],
+ "decisions": [
+  {
+   "after_month": "2026-05",
+   "challenger_cutoff": "2026-06-01",
+   "champion_cutoff": "2025-01-01",
+   "promoted": true,
+   "reason": "challenger clearly better",
+   "diff_pct_points": -1.616,
+   "ci95": [
+    -1.828,
+    -1.396
+   ]
+  }
+ ],
+ "summary": {
+  "frozen_no_refresh": {
+   "mdape_pct": 10.913,
+   "within_10pct": 46.505,
+   "within_20pct": 76.071,
+   "r2_log_psm": 0.651,
+   "n": 276531
+  },
+  "frozen": {
+   "mdape_pct": 6.8,
+   "within_10pct": 65.373,
+   "within_20pct": 88.26,
+   "r2_log_psm": 0.847,
+   "n": 276531
+  },
+  "triggered": {
+   "mdape_pct": 6.557,
+   "within_10pct": 66.931,
+   "within_20pct": 89.529,
+   "r2_log_psm": 0.856,
+   "n": 276531
+  },
+  "monthly_no_refresh": {
+   "mdape_pct": 6.372,
+   "within_10pct": 67.959,
+   "within_20pct": 89.573,
+   "r2_log_psm": 0.845,
+   "n": 276531
+  },
+  "monthly": {
+   "mdape_pct": 6.03,
+   "within_10pct": 70.066,
+   "within_20pct": 91.002,
+   "r2_log_psm": 0.868,
+   "n": 276531
+  },
+  "differences_pct_points": {
+   "monthly_minus_frozen": {
+    "point": -0.77,
+    "ci95": [
+     -1.029,
+     -0.591
+    ]
+   },
+   "frozen_minus_frozen_no_refresh": {
+    "point": -4.113,
+    "ci95": [
+     -4.979,
+     -3.173
+    ]
+   },
+   "monthly_minus_monthly_no_refresh": {
+    "point": -0.342,
+    "ci95": [
+     -0.446,
+     -0.256
+    ]
+   },
+   "triggered_minus_frozen": {
+    "point": -0.243,
+    "ci95": [
+     -0.517,
+     -0.066
+    ]
+   }
+  },
+  "n_models_trained": {
+   "frozen_no_refresh": 1,
+   "frozen": 1,
+   "triggered": 2,
+   "monthly_no_refresh": 22,
+   "monthly": 22
+  },
+  "retrain_requests": 1,
+  "challengers_rejected": 0,
+  "months_with_psi_alert": 16,
+  "months_frozen_worse_than_rule": 7,
+  "months_monthly_better_than_rule": 22,
+  "median_price_aed": 1337352.0,
+  "median_abs_error_aed": {
+   "frozen_no_refresh": 140073.0,
+   "frozen": 90330.0,
+   "triggered": 86664.0,
+   "monthly_no_refresh": 84093.0,
+   "monthly": 79823.0
+  }
+ }
+}

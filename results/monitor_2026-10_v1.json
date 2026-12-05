@@ -1,0 +1,28 @@
+{
+ "month": "2026-10",
+ "days_with_sales": 31,
+ "model_version": "v1",
+ "model_cutoff": "2026-10-01",
+ "n_sales": 8419,
+ "mdape_pct": 6.481,
+ "within_10pct": 67.07,
+ "interval_coverage_pct": 80.78,
+ "building_rule_mdape_pct": 7.735,
+ "reference_mdape_pct": 6.521,
+ "psi": {
+  "log_area_sqm": 0.0248,
+  "rooms": 0.0402,
+  "proj_age_days": 0.2455,
+  "area_vs_market": 0.6835,
+  "segment_vs_market": 0.209
+ },
+ "psi_alerts": [
+  "area_vs_market"
+ ],
+ "psi_warnings": [
+  "proj_age_days",
+  "segment_vs_market"
+ ],
+ "retrain": false,
+ "reasons": []
+}

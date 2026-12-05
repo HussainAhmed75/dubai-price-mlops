@@ -1,0 +1,52 @@
+# All pipeline settings live here. Nothing in the code is tuned on the test months.
+data:
+  raw_file: data/raw/dld_sales_transactions.parquet
+  processed_file: data/processed/features.parquet
+  model_start: "2013-01-01"     # first sale date used as a training row (earlier rows only feed history)
+
+model:
+  # Settings come from the original project (Optuna, 25 trials, tuned on 2024 only).
+  name: dubai-price-lgbm
+  learning_rate: 0.08
+  n_estimators: 447
+  num_leaves: 54
+  min_child_samples: 91
+  colsample_bytree: 0.690258
+  subsample: 0.858839
+  reg_lambda: 0.463665
+  min_split_gain: 0.046672
+  seed: 42
+  n_threads: 2
+
+interval:
+  nominal_coverage: 0.80        # split-conformal band
+  calibration_days: 90          # residuals of the last 90 days before the cutoff
+
+promotion:
+  holdout_days: 30              # last 30 days before the cutoff: unseen by challenger AND champion
+  # Promote the challenger unless it is clearly worse: a paired bootstrap over the holdout
+  # sales gives a 95% interval for (challenger - champion) median % error; reject only if
+  # the whole interval is above the training-noise margin below. Small, noisy differences
+  # favour the fresher model.
+  bootstrap_samples: 1000
+  confidence: 0.95
+  # The bootstrap only covers WHICH sales are in the holdout. Retraining the same data with a
+  # different random seed also moves the error (results/seed_check.json). Margin = 2 x sqrt(2) x
+  # the seed-to-seed SD measured on an independent window (June 2024): a challenger is rejected
+  # only if its whole interval is more than this far above the champion.
+  training_noise_margin_pct_points: 0.19
+
+monitoring:
+  reference_days: 365           # drift reference: last year of training rows
+  psi_warn: 0.10
+  psi_alert: 0.25
+  # retrain when this month's median % error is this many points above the error measured at training time
+  mdape_trigger_pct_points: 1.0
+  # PSI is computed on RELATIVE prices (area or segment vs the whole market), not on price
+  # levels: when the whole market moves, levels always "drift"; what matters is whether the
+  # mix of homes and the relative pricing changed.
+  psi_features: [log_area_sqm, rooms, proj_age_days, area_vs_market, segment_vs_market]
+
+schedule:
+  check_every_seconds: 3600     # the scheduler wakes up hourly; all its state lives in registry.json
+  retrain_every_days: 30        # train a challenger when the last one is this old (the replay's best policy)

@@ -1,0 +1,18 @@
+{
+ "requests": 3,
+ "single_predictions": 3,
+ "batch_requests": 0,
+ "model_versions": {
+  "v2": 3
+ },
+ "top_areas": {
+  "Business Bay": 2,
+  "Al Barsha South Fourth": 1
+ },
+ "property_types": {
+  "Unit": 3
+ },
+ "share_with_warnings_pct": 0.0,
+ "latency_ms_p50": 10.26,
+ "latency_ms_p95": 16.46
+}

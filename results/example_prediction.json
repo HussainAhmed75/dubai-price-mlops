@@ -1,0 +1,27 @@
+{
+ "request": {
+  "area": "Business Bay",
+  "property_type": "Unit",
+  "reg_type": "Ready",
+  "area_sqm": 75,
+  "rooms": 1,
+  "has_parking": true
+ },
+ "response": {
+  "price_aed": 1381000.0,
+  "price_per_sqm_aed": 18410.0,
+  "interval_80": [
+   1196000.0,
+   1595000.0
+  ],
+  "model_version": "v2",
+  "history_as_of": "2026-11-03",
+  "evidence": {
+   "area_sales_past_365d": 5476,
+   "same_type_sales_past_365d": 2318,
+   "project_sales_ever": 0,
+   "building_sales_ever": 0
+  },
+  "warnings": []
+ }
+}

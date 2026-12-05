@@ -1,0 +1,85 @@
+# Dubai home price — full stack
+#
+#   docker compose up -d --build              # mlflow + api + app
+#   docker compose run --rm pipeline prepare  # raw file -> features
+#   docker compose run --rm pipeline train
+#   docker compose run --rm pipeline promote
+#   docker compose run --rm pipeline monitor
+#   docker compose run --rm pipeline refresh-features   # daily: fresh history for the API
+#   docker compose --profile scheduler up -d  # daily refresh + 30-day retrain, restart-safe
+#
+# Open: API docs http://localhost:8000/docs · UI http://localhost:8501 · MLflow http://localhost:5000
+
+x-build: &build
+  context: .
+  dockerfile: docker/Dockerfile
+  args:
+    BASE_IMAGE: ${BASE_IMAGE:-python:3.12-slim}
+
+x-common-env: &common-env
+  MLFLOW_TRACKING_URI: http://mlflow:5000
+  TZ: Asia/Dubai
+
+services:
+  mlflow:
+    build: { <<: *build, target: pipeline }
+    image: dubai-price/pipeline:latest
+    entrypoint: ["mlflow", "server"]
+    command: ["--backend-store-uri", "sqlite:////app/artifacts/mlflow/mlflow.db",
+              "--artifacts-destination", "/app/artifacts/mlflow/artifacts",
+              "--host", "0.0.0.0", "--port", "5000", "--allowed-hosts", "*"]
+    user: "1000"
+    volumes: [artifacts:/app/artifacts]
+    ports: ["5000:5000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    restart: unless-stopped
+
+  pipeline:
+    build: { <<: *build, target: pipeline }
+    image: dubai-price/pipeline:latest
+    environment: *common-env
+    volumes:
+      - artifacts:/app/artifacts
+      - ./data/raw:/app/data/raw:ro
+    depends_on:
+      mlflow: { condition: service_healthy }
+    profiles: ["jobs"]
+
+  api:
+    build: { <<: *build, target: api }
+    image: dubai-price/api:latest
+    volumes: [artifacts:/app/artifacts]
+    ports: ["8000:8000"]
+    restart: unless-stopped
+
+  app:
+    build: { <<: *build, target: app }
+    image: dubai-price/app:latest
+    environment:
+      API_URL: http://api:8000
+    volumes: [artifacts:/app/artifacts:ro]
+    ports: ["8501:8501"]
+    depends_on: [api]
+    restart: unless-stopped
+
+  # hourly check, state kept in registry.json (restart-safe):
+  # refresh the API's history daily; every 30 days monitor, train a challenger and run the gate
+  scheduler:
+    image: dubai-price/pipeline:latest
+    environment: *common-env
+    command: ["schedule"]
+    volumes:
+      - artifacts:/app/artifacts
+      - ./data/raw:/app/data/raw:ro
+    depends_on:
+      mlflow: { condition: service_healthy }
+    profiles: ["scheduler"]
+    restart: unless-stopped
+
+volumes:
+  artifacts:
