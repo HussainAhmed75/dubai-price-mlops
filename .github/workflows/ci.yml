@@ -1,0 +1,48 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements/*.txt
+      - run: pip install -r requirements/dev.txt
+      - name: Lint
+        run: ruff check .
+      - name: Unit, leakage, training/serving parity and API tests
+        run: pytest -q
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the three images
+        run: |
+          for t in pipeline api app; do
+            docker build -f docker/Dockerfile --target $t -t dubai-price/$t:ci .
+          done
+      - name: Smoke test - train on the sample inside the container, then call the API
+        run: |
+          docker volume create art
+          RUN="docker run --rm -v art:/app/artifacts -v $PWD/tests/fixtures:/app/data/raw:ro \
+               -e DUBAI_RAW_FILE=/app/data/raw/dld_sample.parquet \
+               -e MLFLOW_TRACKING_URI=sqlite:////app/artifacts/mlflow.db dubai-price/pipeline:ci"
+          $RUN prepare
+          $RUN train --cutoff 2023-04-01
+          $RUN promote
+          docker run -d --name api -p 8000:8000 -v art:/app/artifacts dubai-price/api:ci
+          for i in $(seq 1 30); do curl -sf localhost:8000/health | grep -q '"ok"' && break; sleep 2; done
+          AREA=$(curl -s localhost:8000/areas | python -c "import json,sys; print(json.load(sys.stdin)[0]['area'])")
+          curl -sf -X POST localhost:8000/predict -H 'content-type: application/json' \
+               -d "{\"area\":\"$AREA\",\"property_type\":\"Unit\",\"reg_type\":\"Ready\",\"area_sqm\":80,\"rooms\":1}" | tee out.json
+          python -c "import json; p=json.load(open('out.json')); assert p['price_aed'] > 0"
