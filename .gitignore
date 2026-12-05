@@ -1,0 +1,11 @@
+# data comes from Kaggle (see README); the small test sample is committed
+data/
+!tests/fixtures/*.parquet
+artifacts/
+notes/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+mlruns/
